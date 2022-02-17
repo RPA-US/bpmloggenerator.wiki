@@ -1,4 +1,4 @@
-The aim of these documents is to explain the _AGOSUIRPA _project.
+The aim of these documents is to explain the _AGOSUIRPA_ project.
 
 First, the purpose of the _AGOSUIRPA_ project, its objectives, the point to which it will be developed, future work to be carried out, etc. will be presented.
 
