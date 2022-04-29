@@ -14,7 +14,8 @@ The project main objectives are:
 ## Future Work
 
 This is an evolutive project with a lot of future improvements to add. 
-* New feature extraction functionalities.
+* New feature extraction functions.
 * New generate logs systems.
 * Extend the variety and complexity of the results in a more realistic and closer to the industry.
 * Cohesion of the project with future RPA-related developments.
+* Complementary functionalities to assist the users and extend the scope of the application.
