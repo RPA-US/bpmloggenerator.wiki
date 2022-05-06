@@ -8,7 +8,7 @@ You can use the deployed project of [AGOSUIRPA](http://canela.lsi.us.es/agosuirp
 - [Use the application](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#preparation)
     - [Preparations](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#preparation)
         - [Previous requirements](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Previous-requirements)
-        - [JSON files for Configuration](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#JSON-files-or-Configuration)
+        - [JSON files for Configuration](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#JSON-files-for-Configuration)
     - [Create new dataset](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Create-new-dataset)
         - [Dataset configuration](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Dataset-configuration)
         - [JSON configuration](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#JSON-configuration)
@@ -19,7 +19,7 @@ You can use the deployed project of [AGOSUIRPA](http://canela.lsi.us.es/agosuirp
     - [Resources](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Resources)
     - [New variability functions](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#New-variability-functions)
         - [Create functions](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Create-functions)
-        - [Create params for functions](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Create-params-fo-functions)
+        - [Create params for functions](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#Create-params-for-functions)
 
 ## Use the application
 ### Preparation
@@ -62,7 +62,7 @@ In case you do not have the configuration JSON, they can be generated with the c
 
 ### Configuration wizard
 
-Press the **wizard** button next to the select file for ***Scenario Variability configuration* or **Case Variability configuration**.
+Press the **wizard** button next to the select file for **Scenario Variability configuration** or **Case Variability configuration**.
 
 #### Column variability configuration
 
@@ -91,18 +91,46 @@ Once you have edited the screenshot, you can see the order of the edits to be ma
 
 Not only you can see in descending order the execution of the modifications to be made, but also the specific id of such edition, to be used as a reference in some dependency functions when you want to edit screenshots maintaining consistency between them with the same content. For example, use in capturing the same types of buttons that were used in a previous screenshot, use the same icon among the randomly selected ones by the variability function, etc.
 
-As an additional point, the **screenshot configuration** screen have the same type of configuration for both **Scenario Variability configuration** and **Case Variability configuration**.
+As an additional point, the **screenshot configuration** screen has the same type of configuration for both **Scenario Variability configuration** and **Case Variability configuration**.
+
 ## Configure the application
+
+Within the database, there is information that can be added/modified for use in the application, such as:
+
+- *GUIComponent:* The GUI element to change in the screenshot. His content is the path to the image in the **resources** of the backend application.
+- *GUIComponent Category:* GUI components classified by type: ImageView, DeleteButton, TextInput, etc.
+- *Variability function:* The variability function to be used in the log or user interface to apply variability.
+- *Variability function category:* Variability function classified by type: List, Text, Screenshot, APP.
+- *Function param:* Parameters used by the variability functions. The param's are dictated by the administrator, and filled in for each use of the functions by the users of the application.
+- *Function param category:* Function param classified by type: Text, Number, Font, Interfaz element, list of params.
+
 
 ### Resources
 
+Within the resources of the application, there is a necessary content, such as:
+- *GUIComponent image:* The image element to change in the screenshot.
+- *Font:* The font used in the application. By defect 'Roboto-Black.ttf'.
+- *Template_experiments:* Directory with 3 experiments precreated, used as a template by new users of the application.
+
+/**imagen de la pantalla de la estructura de directorios con su contenido**
+
 ### New variability functions
+
+While for the rest of the elements of the application, it is only necessary to add content to the resources and the database, for the creation of the functions, it is necessary to add content to the backend code of the application.
 
 #### Create functions
 
+To create a new variability function:
+- **.py** file needs to be created in one of the directories within the plugins directory: list, text, app, screenshot.
+- In this .py file add the variability function created.
+
+/**imagen de la pantalla de la estructura de directorios con su contenido**
+
 #### Create params for functions
 
+Once the function is added to the backend, it must be registered by function name in the database. The necessary parameters must be created for the function with their respective category and associated function, as well as the order in which the parameters are passed to the function.
 
+/**imagen de la pantalla de la estructura de directorios con su contenido**
 
 
 
