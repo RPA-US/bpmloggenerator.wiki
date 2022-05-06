@@ -27,7 +27,8 @@ You can use the deployed project of [AGOSUIRPA](http://canela.lsi.us.es/agosuirp
 #### Previous requirements
 
 To use the application, you need to create an account:
-/**imagen de la pantalla de sign up**
+
+
 - Use your email as user identification. 
 - Create a password.
 - Reintroduce the password.
