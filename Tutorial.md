@@ -27,9 +27,11 @@ You can use the deployed project of [AGOSUIRPA](http://canela.lsi.us.es/agosuirp
 #### Previous requirements
 
 To use the application, you need to create an account:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131509-f1420af4-f7e0-48c2-ad36-58d98c270fc7.png" alt="sign-in"/>
+</p>
 
-![sign-in](https://user-images.githubusercontent.com/17122493/167131509-f1420af4-f7e0-48c2-ad36-58d98c270fc7.png)
-**Figure 1: Sign in form for AGOSUIRPA platform.**
+*Figure 1: Sign in form for AGOSUIRPA platform.*
 
 - Use your email as user identification. 
 - Create a password.
@@ -42,15 +44,21 @@ To create a new synthetic dataset, you need the screenshots of the action steps 
 ### Create new dataset
 Access the **add experiment** section by clicking on the corresponding button.
 
-![listar-experimentos](https://user-images.githubusercontent.com/17122493/167131580-fd58241f-d2b7-4a31-a897-1f7c5547f586.png)
-**Figure 2: List of experiments.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131580-fd58241f-d2b7-4a31-a897-1f7c5547f586.png" alt="list-experiments"/>
+</p>
+
+*Figure 2: List of experiments.*
 
 #### Dataset configuration
 
 First of all, configure the creation of the synthetic dataset:
 
-![add-form](https://user-images.githubusercontent.com/17122493/167131628-384a5404-d5f3-4856-8c3b-98f789e00281.png)
-**Figure 3: Form to configure the creation of a synthetic dataset.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131628-384a5404-d5f3-4856-8c3b-98f789e00281.png" alt="add-form"/>
+</p>
+
+*Figure 3: Form to configure the creation of a synthetic dataset.*
 
 In the form you need:
 - *Name:* The name you want to give to this experiment.
@@ -75,16 +83,25 @@ Press the **wizard** button next to the select file for **Scenario Variability c
 
 if you press the **wizard** button for **Case Variability configuration**, then it will access the activity configuration screen.
 
-![activity-selection](https://user-images.githubusercontent.com/17122493/167131670-73118cd3-5f60-4e77-a1c3-5cf9c74ed08b.png)
-**Figure 4: Activity selection screen for variability configuration.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131670-73118cd3-5f60-4e77-a1c3-5cf9c74ed08b.png" alt="activity-selection"/>
+</p>
+
+*Figure 4: Activity selection screen for variability configuration.*
 
 In this screen, you can access to the activity to variate.
 
-![configure_column_params](https://user-images.githubusercontent.com/17122493/167131698-7718194d-7307-4dd6-bf29-d7c03d7a56e9.png)
-**Figure 5: Column selection for variability configuration.**
+<p align="center">
+  <img src="configure_params" alt="configure_column_params"/>
+</p>
 
-![configure_params](https://user-images.githubusercontent.com/17122493/167131713-eef46d80-3f1b-418e-9253-7e7c22932e0d.png)
-**Figure 6: Configure the functions params of a column variability.**
+*Figure 5: Column selection for variability configuration.*
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131713-eef46d80-3f1b-418e-9253-7e7c22932e0d.png" alt="configure_params"/>
+</p>
+
+*Figure 6: Configure the functions params of a column variability.*
 
 Once you have accessed the column variability configuration, you can select the row you want to configure, select the variability function, and configure the parameters corresponding to that function.
 
@@ -94,13 +111,19 @@ In case you want to variate the screenshot, you can click on the **Screenshot co
 
 If you press the **wizard** button for **Scenario Variability configuration**, then it will access the selection of activities to configure screenshots.
 
-![scenario_activity_selection](https://user-images.githubusercontent.com/17122493/167131825-ed543069-20e5-4f70-a457-e61402da3f9c.png)
-**Figure 7: Activity selection screen for scenario configuration.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131825-ed543069-20e5-4f70-a457-e61402da3f9c.png" alt="scenario_activity_selection"/>
+</p>
+
+*Figure 7: Activity selection screen for scenario configuration.*
 
 Once you have accessed the activity to configure, you access to the **Screenshot configuration**.
 
-![screenshot_dni_short (1)](https://user-images.githubusercontent.com/17122493/167131863-13fd01d1-a641-4aa9-935e-ed55428d85c9.png)
-**Figure 8: GUI configuration screen to apply variability to screenshots.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131863-13fd01d1-a641-4aa9-935e-ed55428d85c9.png" alt="screenshot_dni_short"/>
+</p>
+
+*Figure 8: GUI configuration screen to apply variability to screenshots.*
 
 On the screen, you can select the element in the capture that you want to vary, the variability function and the corresponding parameters.
 Once you have edited the screenshot, you can see the order of the edits to be made to the image, the image coordinates of the edit and the function to be used. If you wish, you can delete a variability that you have configured.
@@ -125,8 +148,11 @@ Within the database, there is information that can be added/modified for use in 
 
 Within the resources of the application, there is a necessary content, such as:
 
-![directorio_resources](https://user-images.githubusercontent.com/17122493/167131945-2c122bb4-de94-4972-9020-a8fbcd3ee368.png)
-**Figure 9: Content and structure of resources dir in the root directory of the project.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167131945-2c122bb4-de94-4972-9020-a8fbcd3ee368.png" alt="directorio_resources"/>
+</p>
+
+*Figure 9: Content and structure of resources dir in the root directory of the project.*
 
 - *GUIComponent image:* The image element to change in the screenshot.
 - *Font:* The font used in the application. By defect 'Roboto-Black.ttf'.
@@ -140,8 +166,11 @@ While for the rest of the elements of the application, it is only necessary to a
 
 To create a new variability function:
 
-![directorio_plugins](https://user-images.githubusercontent.com/17122493/167132103-623675d6-4a50-4b83-b330-885f503e1eb0.png)
-**Figure 10: Content and structure of plugins dir in the root directory of the project.**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/17122493/167132103-623675d6-4a50-4b83-b330-885f503e1eb0.png" alt="directorio_plugins"/>
+</p>
+
+*Figure 10: Content and structure of plugins dir in the root directory of the project.*
 
 - **.py** file needs to be created in one of the directories within the plugins directory: list, text, app, screenshot.
 - In this .py file add the variability function created.
