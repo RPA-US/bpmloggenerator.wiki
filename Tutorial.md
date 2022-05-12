@@ -2,7 +2,7 @@
 
 This is a brief tutorial for the use of AGOSUIRPA project to create synthetic UI and logs.
 
-You can use the limited deployed project of [AGOSUIRPA](http://canela.lsi.us.es/agosuirpa/login), or create your own instance following the *README* guide in the project directory.
+You can use the deployed project with limited resources ([AGOSUIRPA](http://canela.lsi.us.es/agosuirpa/login)), or create your own instance following the *README* guide in the project directory.
 
 ## Content
 - [Use the application](https://github.com/RPA-US/agosuirpa/wiki/Tutorial#preparation)
