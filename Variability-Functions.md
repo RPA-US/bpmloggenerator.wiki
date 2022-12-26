@@ -170,10 +170,19 @@ Insert a random word in the GUI component coordinates. The parameters are: Font 
  
 ## random_sentence_in_image
 This function id is traced with the function *random_sentence_image*.
-Insert a random sentence in the GUI component coordinates. The parameters are Font family, Font size, Font color, Background color, and Character delimitation for a paragraph.
-1. Source path with filename of the original capture screenshot.
-2. Destination path for the screenshot copy.
-3. Number for the new capture filename.
+Insert a random sentence in the GUI component coordinates. The parameters are:
+1. Font family, Font size, Font color, Background color, and Character delimitation for a paragraph.
+2. Source path with filename of the original capture screenshot.
+3. Destination path for the screenshot copy.
+4. Number for the new capture filename.
+
+## truncated_random_sentence_in_image
+This function id is traced with the function *random_sentence_image*.
+Insert a random sentence in the GUI component coordinates. The parameters are:
+1. Font family, Font size, Font color, Background color, and (in contrast to _random_sentence_in_image_) Character delimitation for the sentence, becasue this function only set one line instead of a paragraph.
+2. Source path with filename of the original capture screenshot.
+3. Destination path for the screenshot copy.
+4. Number for the new capture filename.
 
 ## image_copy_renamed
 This function id is traced with the function *generate_copied_capture_without_root*.
@@ -191,3 +200,25 @@ The arguments in order are:
 1. Source path with filename of the original capture screenshot.
 2. Destination path for the screenshot copy.
 3. Number for the new capture filename.
+
+## gui_component_status
+This function assign an status to an UI element present in the screenshot. Only Leaf UI Elements or Simple UI Elements can have an associated state. Composed UI Elements (forms, dialogs, sheets...) have another information associated like caption, or key-value pairs...
+    
+States communicate the status of UI elements to the user. Each state should be visually similar and not drastically alter a component, but must have clear affordances that distinguish it from other states and the surrounding layout. States must have clear affordances that distinguish them from one other.
+
+The arguments in order are:
+1. The status to be assigned to the UI element
+2. Source path with filename of the original capture screenshot.
+3. Destination path for the screenshot copy.
+4. Number for the new capture filename.
+
+The possible values for an UI element status are:
+
+*     Enabled: An enabled state communicates an interactive component or element.
+*     Disabled: A disabled state communicates a noninteractive component or element.
+*     Hover: A hover state communicates when a user has placed a cursor above an interactive element.
+*     Focused: A focused state communicates when a user has highlighted an element, using an input method such as a keyboard or voice.
+*     Selected: A selected state communicates a user choice.
+*     Activated: An activated state communicates a highlighted destination, whether initiated by the user or by default.
+*     Pressed: A pressed state communicates a user tap.
+*     Dragged: A dragged state communicates when a user presses and moves an element.
